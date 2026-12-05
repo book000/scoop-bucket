@@ -1,11 +1,11 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.2.49",
+    "version": "0.3.0",
     "description": "Idling Light Manager",
     "homepage": "https://github.com/tomacheese/IdlingLightManager",
     "license": "MIT",
-    "url": "https://github.com/tomacheese/IdlingLightManager/releases/download/v0.2.49/IdlingLightManager.zip",
-    "hash": "74a614b8e4542c2e5e5d19e72d2c1815af69d21bd52dd7a0f28f7a203b113315",
+    "url": "https://github.com/tomacheese/IdlingLightManager/releases/download/v0.3.0/IdlingLightManager.zip",
+    "hash": "91420331dac9ed35e4b8a2625b39dfe545252355162d042c8fc4eca68c7bd06c",
     "shortcuts": [
         [
             "IdlingLightManager.exe",
