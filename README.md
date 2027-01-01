@@ -15,6 +15,6 @@ scoop bucket add book000-bucket https://github.com/book000/scoop-bucket
 - [freefilesync](https://freefilesync.org): 14.14
 - [IdlingLightManager](https://github.com/tomacheese/IdlingLightManager): 0.5.10
 - [jquake](https://jquake.net/): 1.8.5
-- [ScreenRelay](https://github.com/tomacheese/ScreenRelay): 0.4.7
-- [splashscreen-changer](https://github.com/tomacheese/splashscreen-changer): 1.1.115
-- [SpoutRelay](https://github.com/tomacheese/SpoutRelay): 0.8.47
+- [ScreenRelay](https://github.com/tomacheese/ScreenRelay): 0.4.8
+- [splashscreen-changer](https://github.com/tomacheese/splashscreen-changer): 1.1.116
+- [SpoutRelay](https://github.com/tomacheese/SpoutRelay): 0.8.48
