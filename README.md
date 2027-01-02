@@ -11,7 +11,7 @@ scoop bucket add book000-bucket https://github.com/book000/scoop-bucket
 ## Apps
 
 - [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): 1.1.5
-- [ElitesRNGAuraObserver](https://github.com/tomacheese/ElitesRNGAuraObserver): 1.6.7
+- [ElitesRNGAuraObserver](https://github.com/tomacheese/ElitesRNGAuraObserver): 1.6.8
 - [freefilesync](https://freefilesync.org): 14.14
 - [IdlingLightManager](https://github.com/tomacheese/IdlingLightManager): 0.5.10
 - [jquake](https://jquake.net/): 1.8.5
