@@ -1,11 +1,11 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.6.7",
+    "version": "1.6.8",
     "description": "When an aura is obtained in Elite's RNG Land, a notification will be sent to Windows Toast and Discord Webhook.",
     "homepage": "https://github.com/tomacheese/ElitesRNGAuraObserver",
     "license": "MIT",
-    "url": "https://github.com/tomacheese/ElitesRNGAuraObserver/releases/download/v1.6.7/ElitesRNGAuraObserver.zip",
-    "hash": "26a549791f25bf4824b7cb45d8e5724cee3a73bc0b2aed3059ad14f6ee66013d",
+    "url": "https://github.com/tomacheese/ElitesRNGAuraObserver/releases/download/v1.6.8/ElitesRNGAuraObserver.zip",
+    "hash": "4e5e41d46430ab80f4bb0f737a2ee7297dc34c1e39f710d815ef07b083029238",
     "shortcuts": [
         [
             "ElitesRNGAuraObserver.exe",
